@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лесной — Кафе-бар в Бишкеке | Авторская европейская кухня</title>
+    <meta name="description" content="Лесной — самый зелёный кафе-бар в Бишкеке. Авторская европейская кухня, коктейли, завтраки, живая музыка. ул. Ибраимова, 70. Ежедневно 7:30–01:00.">
+    <meta name="keywords" content="Лесной, Lesnoy, кафе-бар Бишкек, ресторан Бишкек, завтраки Бишкек, коктейли Бишкек, живая музыка Бишкек, Ибраимова 70">
+    <meta property="og:title" content="🌿 Лесной — самый зелёный кафе-бар в Бишкеке">
+    <meta property="og:description" content="Авторская европейская кухня · Завтраки с 7:30 · Коктейли · Живая музыка. ★ 4.7 (437 отзывов). ул. Ибраимова, 70.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lesnoy.kg">
+    <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 630'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%230a1f0a'/%3E%3Cstop offset='50%25' style='stop-color:%23166534'/%3E%3Cstop offset='100%25' style='stop-color:%230a1f0a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1200' height='630' fill='url(%23bg)'/%3E%3Ctext x='80' y='240' font-family='Georgia,serif' font-size='90' fill='%234ade80' font-weight='bold'%3E🌿 Лесной%3C/text%3E%3Ctext x='80' y='320' font-family='Arial,sans-serif' font-size='36' fill='%2385d985'%3EСамый зелёный кафе-бар в Бишкеке%3C/text%3E%3Ctext x='80' y='390' font-family='Arial,sans-serif' font-size='26' fill='%23ffffff' opacity='0.7'%3E🍽️ Авторская кухня %26nbsp;·%26nbsp; 🍹 Коктейли %26nbsp;·%26nbsp; 🎵 Живая музыка%3C/text%3E%3Ctext x='80' y='460' font-family='Arial,sans-serif' font-size='55' fill='%23f5b342'%3E★★★★★%3C/tspan%3E%3Ctext x='380' y='460' font-family='Arial,sans-serif' font-size='30' fill='%23ffffff'%3E4.7 %26nbsp;(437 отзывов)%3C/text%3E%3Ctext x='80' y='540' font-family='Arial,sans-serif' font-size='24' fill='%23ffffff' opacity='0.5'%3E📍 ул. Ибраимова, 70 %26nbsp;·%26nbsp; 🕐 7:30–01:00%3C/text%3E%3Ctext x='1050' y='530' font-family='Georgia,serif' font-size='120' fill='%234ade80' opacity='0.12'%3E🌿%3C/text%3E%3C/svg%3E">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: {
+                            50: '#f0faf0', 100: '#dcf5dc', 200: '#b8eab8', 300: '#85d985',
+                            400: '#4ade80', 500: '#22c55e', 600: '#16a34a', 700: '#15803d',
+                            800: '#166534', 900: '#14532d', 950: '#0a1f0a',
+                        }
+                    },
+                    fontFamily: { display: ['"Playfair Display"', 'Georgia', 'serif'], body: ['"Inter"', 'system-ui', 'sans-serif'] },
+                    animation: { 'fade-in': 'fadeIn 1s ease-out forwards', 'float': 'float 6s ease-in-out infinite' },
+                    keyframes: {
+                        fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+                        float: { '0%, 100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-10px)' } }
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', system-ui, sans-serif; background: #f6f7f0; color: #1a1e11; overflow-x: hidden; }
+        .hero { position: relative; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(160deg, #0a1f0a 0%, #166534 25%, #1a2e1a 50%, #0a1f0a 100%); overflow: hidden; }
+        .hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 30% 40%, rgba(74, 222, 128, 0.08) 0%, transparent 50%), radial-gradient(ellipse at 70% 60%, rgba(212, 134, 42, 0.05) 0%, transparent 50%); pointer-events: none; }
+        .hero::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 200px; background: linear-gradient(0deg, #f6f7f0 0%, transparent 100%); pointer-events: none; }
+        .leaf { position: absolute; font-size: 2rem; opacity: 0.08; user-select: none; animation: float 8s ease-in-out infinite; }
+        .green-line { width: 80px; height: 2px; background: linear-gradient(90deg, transparent, #4ade80, transparent); margin: 1.2rem auto; }
+        .section-title { font-family: 'Playfair Display', Georgia, serif; font-size: 2.8rem; color: #166534; text-align: center; }
+        @media (max-width: 768px) { .section-title { font-size: 2rem; } }
+        .card { background: white; border: 1px solid rgba(22, 101, 52, 0.1); border-radius: 20px; padding: 2rem; transition: all 0.4s ease; box-shadow: 0 4px 20px rgba(0,0,0,0.03); }
+        .card:hover { transform: translateY(-6px); box-shadow: 0 20px 60px rgba(22, 101, 52, 0.08); border-color: rgba(22, 101, 52, 0.2); }
+        .review-card { background: white; border: 1px solid rgba(22, 101, 52, 0.08); border-radius: 16px; padding: 1.75rem; position: relative; }
+        .review-card::before { content: '"'; position: absolute; top: -5px; left: 18px; font-size: 4rem; color: rgba(22, 101, 52, 0.1); font-family: Georgia, serif; line-height: 1; }
+        .menu-item { display: flex; justify-content: space-between; align-items: center; padding: 0.8rem 0; border-bottom: 1px solid rgba(22, 101, 52, 0.06); }
+        .menu-item:last-child { border-bottom: none; }
+        .btn-green { background: linear-gradient(135deg, #22c55e, #16a34a); color: white; font-weight: 500; transition: all 0.3s ease; border: none; cursor: pointer; }
+        .btn-green:hover { background: linear-gradient(135deg, #4ade80, #22c55e); transform: translateY(-2px); box-shadow: 0 8px 30px rgba(22, 163, 74, 0.3); }
+        .btn-outline-green { background: transparent; border: 1px solid rgba(22, 101, 52, 0.3); color: #166534; transition: all 0.3s ease; }
+        .btn-outline-green:hover { background: rgba(22, 101, 52, 0.05); border-color: #16a34a; transform: translateY(-2px); }
+        .navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 40; padding: 1rem 0; transition: all 0.3s ease; background: transparent; }
+        .navbar.scrolled { background: rgba(10, 31, 10, 0.92); backdrop-filter: blur(12px); padding: 0.6rem 0; border-bottom: 1px solid rgba(74, 222, 128, 0.1); }
+        .navbar.scrolled a { color: #e8ebd6 !important; }
+        .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+        .reveal-d1 { transition-delay: 0.1s; } .reveal-d2 { transition-delay: 0.2s; }
+        .reveal-d3 { transition-delay: 0.3s; } .reveal-d4 { transition-delay: 0.4s; }
+        .mobile-cta { position: fixed; bottom: 0; left: 0; right: 0; background: rgba(255,255,255,0.96); backdrop-filter: blur(12px); border-top: 1px solid rgba(22, 101, 52, 0.1); padding: 0.75rem 1rem; display: flex; gap: 0.75rem; z-index: 50; }
+        @media (min-width: 769px) { .mobile-cta { display: none; } }
+        @media (max-width: 768px) { body { padding-bottom: 80px; } }
+        .map-container { width: 100%; height: 350px; border-radius: 16px; overflow: hidden; }
+        .map-container iframe { width: 100%; height: 100%; }
+        ::-webkit-scrollbar { width: 8px; } ::-webkit-scrollbar-track { background: #f6f7f0; } ::-webkit-scrollbar-thumb { background: rgba(22, 101, 52, 0.3); border-radius: 4px; }
+    </style>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+    <div class="max-w-6xl mx-auto px-4 flex items-center justify-between">
+        <a href="#hero" class="text-xl font-display text-[#4ade80] tracking-wider">🌿 Лесной</a>
+        <div class="hidden md:flex items-center gap-6 text-sm text-white/80">
+            <a href="#about" class="hover:text-[#4ade80] transition-colors">О нас</a>
+            <a href="#menu" class="hover:text-[#4ade80] transition-colors">Меню</a>
+            <a href="#features" class="hover:text-[#4ade80] transition-colors">Почему мы</a>
+            <a href="#reviews" class="hover:text-[#4ade80] transition-colors">Отзывы</a>
+            <a href="#contact" class="hover:text-[#4ade80] transition-colors">Контакты</a>
+            <a href="#booking" class="btn-green px-5 py-2 rounded-full text-sm">Забронировать</a>
+        </div>
+        <button id="menuToggle" class="md:hidden text-[#4ade80] text-2xl">☰</button>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden px-4 pt-4 pb-6 bg-[#0a1f0a]/95 backdrop-blur-lg">
+        <a href="#about" class="block text-white/70 hover:text-[#4ade80] py-2">О нас</a>
+        <a href="#menu" class="block text-white/70 hover:text-[#4ade80] py-2">Меню</a>
+        <a href="#features" class="block text-white/70 hover:text-[#4ade80] py-2">Почему мы</a>
+        <a href="#reviews" class="block text-white/70 hover:text-[#4ade80] py-2">Отзывы</a>
+        <a href="#contact" class="block text-white/70 hover:text-[#4ade80] py-2">Контакты</a>
+        <a href="#booking" class="block btn-green text-center px-5 py-2 rounded-full mt-2">Забронировать</a>
+    </div>
+</nav>
+
+<section class="hero" id="hero">
+    <div class="leaf" style="top:15%;left:5%;">🌿</div>
+    <div class="leaf" style="top:25%;right:8%;animation-delay:2s;">🍃</div>
+    <div class="leaf" style="bottom:20%;left:12%;animation-delay:4s;">🌱</div>
+    <div class="leaf" style="top:40%;right:3%;animation-delay:1s;">🌿</div>
+    <div class="leaf" style="bottom:30%;right:15%;animation-delay:3s;">🍀</div>
+    <div class="relative z-10 text-center px-4 max-w-4xl">
+        <div class="text-6xl md:text-7xl mb-2 animate-fade-in" style="animation-delay:0s;opacity:0;">🌲</div>
+        <h1 class="text-6xl md:text-8xl lg:text-9xl font-display text-[#4ade80] tracking-wide mb-3 animate-fade-in" style="animation-delay:0.2s;opacity:0;">Лесной</h1>
+        <p class="text-lg md:text-xl text-[#b8eab8] font-light tracking-wide mb-2 animate-fade-in" style="animation-delay:0.4s;opacity:0;">Самый зелёный кафе-бар в Бишкеке</p>
+        <div class="green-line mb-4"></div>
+        <p class="text-base md:text-lg text-white/60 font-light max-w-xl mx-auto mb-6 animate-fade-in" style="animation-delay:0.5s;opacity:0;">Авторская европейская кухня · Живая музыка · Коктейли · Завтраки с 7:30</p>
+        <div class="flex items-center justify-center gap-3 mb-7 animate-fade-in" style="animation-delay:0.7s;opacity:0;">
+            <span class="text-yellow-400 text-lg">★</span>
+            <span class="text-white font-semibold text-lg">4.7</span>
+            <span class="text-white/30">|</span>
+            <span class="text-white/50">437 отзывов</span>
+            <span class="text-white/20">·</span>
+            <span class="text-yellow-400 text-lg">★</span>
+            <span class="text-white font-semibold">5.0</span>
+            <span class="text-white/50">Yandex</span>
+        </div>
+        <div class="flex flex-wrap justify-center gap-3 animate-fade-in" style="animation-delay:0.9s;opacity:0;">
+            <a href="#booking" class="btn-green px-7 py-3 rounded-full text-base">📅 Забронировать столик</a>
+            <a href="#menu" class="btn-outline-green px-7 py-3 rounded-full text-base text-[#b8eab8] border-white/20 hover:border-[#4ade80] hover:text-[#4ade80]">🍽️ Меню</a>
+            <a href="https://glovoapp.com/ru/kg/bishkek/stores/kafe-bar-lesnoj-bsk" target="_blank" class="btn-outline-green px-7 py-3 rounded-full text-base text-[#b8eab8] border-white/20 hover:border-[#4ade80] hover:text-[#4ade80]">🚚 Доставка</a>
+        </div>
+        <div class="mt-8 text-sm text-white/30 tracking-wide animate-fade-in" style="animation-delay:1.1s;opacity:0;">ул. Ибраимова, 70 · Ежедневно 7:30–01:00</div>
+    </div>
+</section>
+
+<section id="about" class="py-20 md:py-28 px-4">
+    <div class="max-w-6xl mx-auto">
+        <div class="reveal">
+            <p class="text-center text-[#16a34a] text-sm tracking-[0.25em] uppercase mb-2">Добро пожаловать в лес</p>
+            <h2 class="section-title mb-3">О «Лесном»</h2>
+            <div class="green-line"></div>
+        </div>
+        <div class="mt-12 grid md:grid-cols-2 gap-12 items-center">
+            <div class="reveal reveal-d1 space-y-6">
+                <p class="text-gray-700 leading-relaxed text-lg"><span class="text-[#166534] font-semibold">«Лесной»</span> — это не просто кафе-бар. Это зелёный оазис в центре Бишкека, где природа встречается с авторской европейской кухней.</p>
+                <p class="text-gray-500 leading-relaxed">🌿 Больше, чем просто название: мы окружаем вас живыми растениями, натуральным деревом и тёплым светом. У нас одинаково хорошо — за утренним кофе в 7:30 и за бокалом Aperol Spritz ближе к полуночи.</p>
+                <p class="text-gray-500 leading-relaxed">🎵 По вечерам — живая музыка. Днём — уютные завтраки и деловые обеды. В меню — домашняя паста, стейки, супы, десерты ручной работы и одна из лучших коктейльных карт в городе.</p>
+                <div class="flex flex-wrap gap-3 pt-2">
+                    <span class="bg-[#dcf5dc] text-[#166534] px-4 py-1.5 rounded-full text-sm">🌅 Завтраки</span>
+                    <span class="bg-[#dcf5dc] text-[#166534] px-4 py-1.5 rounded-full text-sm">🎵 Живая музыка</span>
+                    <span class="bg-[#dcf5dc] text-[#166534] px-4 py-1.5 rounded-full text-sm">🍹 Авторские коктейли</span>
+                    <span class="bg-[#dcf5dc] text-[#166534] px-4 py-1.5 rounded-full text-sm">🌿 Терраса</span>
+                </div>
+            </div>
+            <div class="reveal reveal-d3">
+                <div class="aspect-[4/3] rounded-2xl bg-gradient-to-br from-[#166534] to-[#0a1f0a] flex items-center justify-center border border-[#4ade80]/20 shadow-xl">
+                    <div class="text-center p-8">
+                        <div class="text-7xl mb-4" style="animation: float 3s ease-in-out infinite;">🌿</div>
+                        <p class="text-[#4ade80] text-xl font-display">Самый зелёный</p>
+                        <p class="text-[#85d985] text-lg">кафе-бар в городе</p>
+                        <div class="w-12 h-0.5 bg-[#4ade80]/40 mx-auto my-4"></div>
+                        <p class="text-white/40 text-sm">3 800+ подписчиков в Instagram</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="features" class="py-20 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+        <div class="reveal"><h2 class="section-title mb-3">Почему «Лесной»</h2><div class="green-line"></div></div>
+        <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="card reveal reveal-d1 text-center"><div class="text-5xl mb-5">🌿</div><h3 class="text-[#166534] text-lg font-display mb-3">Зелёная атмосфера</h3><p class="text-gray-500 text-sm leading-relaxed">Живые растения, натуральное дерево и тёплый свет — вы дышите природой, не выходя из центра города.</p></div>
+            <div class="card reveal reveal-d2 text-center"><div class="text-5xl mb-5">🍽️</div><h3 class="text-[#166534] text-lg font-display mb-3">Авторская кухня</h3><p class="text-gray-500 text-sm leading-relaxed">Европейские блюда с авторским подходом. Паста, стейки, супы, десерты — всё готовится с душой.</p></div>
+            <div class="card reveal reveal-d3 text-center"><div class="text-5xl mb-5">🍹</div><h3 class="text-[#166534] text-lg font-display mb-3">Коктейльная карта</h3><p class="text-gray-500 text-sm leading-relaxed">Обширная карта коктейлей и вин. Aperol Spritz, авторские миксы — вечер в «Лесном» начинается с бокала.</p></div>
+            <div class="card reveal reveal-d1 text-center"><div class="text-5xl mb-5">🌅</div><h3 class="text-[#166534] text-lg font-display mb-3">Завтраки с 7:30</h3><p class="text-gray-500 text-sm leading-relaxed">Начинайте день красиво. Кофе, круассаны, яйца по-разному — для ранних пташек и неспешных утр.</p></div>
+            <div class="card reveal reveal-d2 text-center"><div class="text-5xl mb-5">🎵</div><h3 class="text-[#166534] text-lg font-display mb-3">Живая музыка</h3><p class="text-gray-500 text-sm leading-relaxed">По вечерам — живой звук. Джаз, вокал, акустика — настроение, которое не записать в плейлист.</p></div>
+            <div class="card reveal reveal-d3 text-center"><div class="text-5xl mb-5">🕐</div><h3 class="text-[#166534] text-lg font-display mb-3">Работаем допоздна</h3><p class="text-gray-500 text-sm leading-relaxed">С 7:30 утра до часа ночи. Завтрак, обед, ужин, коктейли — мы здесь весь день.</p></div>
+        </div>
+    </div>
+</section>
+
+<section id="menu" class="py-20 px-4" style="background: #f6f7f0;">
+    <div class="max-w-6xl mx-auto">
+        <div class="reveal"><p class="text-center text-[#16a34a] text-sm tracking-[0.25em] uppercase mb-2">Вкусно, как в лесу</p><h2 class="section-title mb-3">Меню</h2><div class="green-line"></div></div>
+        <div class="mt-12 max-w-4xl mx-auto grid md:grid-cols-2 gap-4">
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-green-100 reveal reveal-d1">
+                <h3 class="text-[#166534] font-display text-xl mb-5 text-center">🌱 Завтраки</h3>
+                <div class="divide-y divide-green-50">
+                    <div class="menu-item"><span class="text-gray-700">Каша авторская</span><span class="text-[#16a34a]">—</span></div>
+                    <div class="menu-item"><span class="text-gray-700">Скрэмбл с лососем</span><span class="text-[#16a34a]">—</span></div>
+                    <div class="menu-item"><span class="text-gray-700">Гранола с йогуртом</span><span class="text-[#16a34a]">—</span></div>
+                    <div class="menu-item"><span class="text-gray-700">Круассаны домашние</span><span class="text-[#16a34a]">—</span></div>
+                    <div class="menu-item"><span class="text-gray-700">Яйца Бенедикт</span><span class="text-[#16a34a]">—</span></div>
+                </div>
+            </div>
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-green-100 reveal reveal-d2">
+                <h3 class="text-[#166534] font-display text-xl mb-5 text-center">🥗 Основное</h3>
+                <div class="divide-y divide-green-50">
+                    <div class="menu-item"><span class="text-gray-700">Паста Альфредо</span><span class="text-[#16a34a]">—</span></div>
+                    <div class="menu-item"><span class="text-gray-700">Суп чечевичный</span><span class="text-[#16a34a]">—</span></div>
+                    <div class="menu-item"><span class="text-gray-700">Брускетта с кониной</span><span class="text-[#16a34a]">—</span></div>
+                    <div class="menu-item"><span class="text-gray-700">Курица гриль</span><span class="text-[#16a34a]">—</span></div>
+                    <div class="menu-item"><span class="text-gray-700">Ягнёнок запечённый</span><span class="text-[#16a34a]">—</span></div>
+                </div>
+            </div>
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-green-100 reveal reveal-d3">
+                <h3 class="text-[#166534] font-display text-xl mb-5 text-center">🍰 Десерты</h3>
+                <div class="divide-y divide-green-50">
+                    <div class="menu-item"><span class="text-gray-700">Чизкейк Сан-Себастьян</span><span class="text-[#16a34a]">—</span></div>
+                    <div class="menu-item"><span class="text-gray-700">Тирамису</span><span class="text-[#16a34a]">—</span></div>
+                    <div class="menu-item"><span class="text-gray-700">Меренговый рулет</span><span class="text-[#16a34a]">—</span></div>
+                    <div class="menu-item"><span class="text-gray-700">Панна-котта</span><span class="text-[#16a34a]">—</span></div>
+                    <div class="menu-item"><span class="text-gray-700">Шоколадный фондан</span><span class="text-[#16a34a]">—</span></div>
+                </div>
+            </div>
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-green-100 reveal reveal-d4">
+                <h3 class="text-[#166534] font-display text-xl mb-5 text-center">🍹 Коктейли</h3>
+                <div class="divide-y divide-green-50">
+                    <div class="menu-item"><span class="text-gray-700">Aperol Spritz</span><span class="text-[#16a34a]">—</span></div>
+                    <div class="menu-item"><span class="text-gray-700">Лесной мохито</span><span class="text-[#16a34a]">—</span></div>
+                    <div class="menu-item"><span class="text-gray-700">Espresso Martini</span><span class="text-[#16a34a]">—</span></div>
+                    <div class="menu-item"><span class="text-gray-700">Negroni</span><span class="text-[#16a34a]">—</span></div>
+                    <div class="menu-item"><span class="text-gray-700">Авторские настойки</span><span class="text-[#16a34a]">—</span></div>
+                </div>
+            </div>
+        </div>
+        <p class="text-center text-gray-400 text-sm mt-8 reveal">Полное меню — в зале и на Glovo. Цены и сезонные позиции уточняйте у официантов.</p>
+    </div>
+</section>
+
+<section id="reviews" class="py-20 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+        <div class="reveal"><p class="text-center text-[#16a34a] text-sm tracking-[0.25em] uppercase mb-2">Говорят гости</p><h2 class="section-title mb-3">Отзывы</h2><div class="green-line"></div></div>
+        <div class="mt-12 grid md:grid-cols-3 gap-6">
+            <div class="review-card reveal reveal-d1"><p class="text-gray-600 leading-relaxed text-sm italic">"Amazing dinner! Great vibe with live music. Food was delicious — lamb, grilled chicken, pasta, bruschetta, and desserts were all great."</p><div class="mt-4 flex items-center gap-1"><span class="text-yellow-400">★★★★★</span><span class="text-gray-400 text-xs ml-2">— Sophia, Google</span></div></div>
+            <div class="review-card reveal reveal-d2"><p class="text-gray-600 leading-relaxed text-sm italic">"Fantastic restaurant in Bishkek. Huge variety of modern food, extensive cocktail and wine list. Decor is lovely, service fantastic."</p><div class="mt-4 flex items-center gap-1"><span class="text-yellow-400">★★★★★</span><span class="text-gray-400 text-xs ml-2">— Tara, Google</span></div></div>
+            <div class="review-card reveal reveal-d3"><p class="text-gray-600 leading-relaxed text-sm italic">"Нежный чизкейк Сан-Себастьян с карамельной корочкой и горячим шоколадом — любовь с первой ложки 🌿"</p><div class="mt-4 flex items-center gap-1"><span class="text-yellow-400">★★★★★</span><span class="text-gray-400 text-xs ml-2">— гость Instagram</span></div></div>
+        </div>
+    </div>
+</section>
+
+<section id="booking" class="py-20 px-4" style="background: #f6f7f0;">
+    <div class="max-w-4xl mx-auto">
+        <div class="reveal"><h2 class="section-title mb-3">Забронировать столик</h2><div class="green-line"></div><p class="text-center text-gray-500 mt-4">Или просто напишите нам в WhatsApp</p></div>
+        <form class="mt-10 max-w-lg mx-auto space-y-4 reveal reveal-d1" onsubmit="event.preventDefault(); document.getElementById('bookingSuccess').classList.remove('hidden'); this.reset();">
+            <div class="grid grid-cols-2 gap-4"><input type="text" placeholder="Ваше имя" required class="w-full px-5 py-3 bg-white border border-green-200 rounded-xl text-gray-700 placeholder-gray-400 focus:outline-none focus:border-[#16a34a] transition-colors"><input type="tel" placeholder="Телефон" required class="w-full px-5 py-3 bg-white border border-green-200 rounded-xl text-gray-700 placeholder-gray-400 focus:outline-none focus:border-[#16a34a] transition-colors"></div>
+            <div class="grid grid-cols-2 gap-4"><input type="date" required class="w-full px-5 py-3 bg-white border border-green-200 rounded-xl text-gray-700 focus:outline-none focus:border-[#16a34a] transition-colors"><input type="time" required class="w-full px-5 py-3 bg-white border border-green-200 rounded-xl text-gray-700 focus:outline-none focus:border-[#16a34a] transition-colors"></div>
+            <input type="number" placeholder="Количество гостей" min="1" required class="w-full px-5 py-3 bg-white border border-green-200 rounded-xl text-gray-700 placeholder-gray-400 focus:outline-none focus:border-[#16a34a] transition-colors">
+            <textarea placeholder="Пожелания (необязательно)" rows="2" class="w-full px-5 py-3 bg-white border border-green-200 rounded-xl text-gray-700 placeholder-gray-400 focus:outline-none focus:border-[#16a34a] transition-colors"></textarea>
+            <div class="flex gap-3"><button type="submit" class="btn-green flex-1 py-3 rounded-xl text-base">📅 Забронировать</button><a href="https://wa.me/996997000027" target="_blank" class="btn-outline-green flex-1 py-3 rounded-xl text-base text-center">💬 WhatsApp</a></div>
+            <div id="bookingSuccess" class="hidden text-center text-[#16a34a] py-4 bg-white border border-[#22c55e]/30 rounded-xl">✓ Спасибо! Мы подтвердим бронь в ближайшее время.</div>
+        </form>
+    </div>
+</section>
+
+<section id="contact" class="py-20 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+        <div class="reveal"><h2 class="section-title mb-3">Контакты</h2><div class="green-line"></div></div>
+        <div class="mt-12 grid md:grid-cols-2 gap-10 items-start">
+            <div class="space-y-5 reveal reveal-d1">
+                <div class="flex items-start gap-4"><span class="text-[#16a34a] text-xl">📍</span><div><p class="text-gray-800 font-medium">Адрес</p><p class="text-gray-500">ул. Ибраимова, 70 (угол ул. Толстого), Бишкек</p></div></div>
+                <div class="flex items-start gap-4"><span class="text-[#16a34a] text-xl">📞</span><div><p class="text-gray-800 font-medium">Телефон</p><p class="text-gray-500">+996 997 000 027</p></div></div>
+                <div class="flex items-start gap-4"><span class="text-[#16a34a] text-xl">🕐</span><div><p class="text-gray-800 font-medium">Часы работы</p><p class="text-gray-500">Ежедневно: 7:30 – 01:00</p><p class="text-sm mt-1" id="statusIndicator">⚪ Проверка...</p></div></div>
+                <div class="flex items-start gap-4"><span class="text-[#16a34a] text-xl">📷</span><div><p class="text-gray-800 font-medium">Instagram</p><a href="https://www.instagram.com/lesnoy.kg/" target="_blank" class="text-[#16a34a] hover:text-[#22c55e] transition-colors">@lesnoy.kg ↗</a></div></div>
+                <div class="flex items-start gap-4"><span class="text-[#16a34a] text-xl">💬</span><div><p class="text-gray-800 font-medium">WhatsApp</p><a href="https://wa.me/996997000027" target="_blank" class="text-[#16a34a] hover:text-[#22c55e] transition-colors">+996 997 000 027 ↗</a></div></div>
+                <div class="flex flex-wrap gap-3 pt-3">
+                    <a href="tel:+996997000027" class="btn-green px-6 py-2.5 rounded-full text-sm">📞 Позвонить</a>
+                    <a href="#booking" class="btn-outline-green px-6 py-2.5 rounded-full text-sm">📅 Забронировать</a>
+                    <a href="https://wa.me/996997000027" target="_blank" class="btn-outline-green px-6 py-2.5 rounded-full text-sm">💬 WhatsApp</a>
+                    <a href="https://maps.google.com/?q=Lesnoy+70+Ibraimov+Bishkek" target="_blank" class="btn-outline-green px-6 py-2.5 rounded-full text-sm">🗺️ Маршрут</a>
+                </div>
+            </div>
+            <div class="reveal reveal-d3">
+                <div class="map-container shadow-lg border border-green-100">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2925.8!2d74.6165!3d42.8722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDLCsDUyJzE5LjkiTiA3NMKwMzcnMDAuMCJF!5e0!3m2!1sru!2skg!4v1" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="py-10 px-4 border-t border-green-100" style="background: #0a1f0a;">
+    <div class="max-w-6xl mx-auto text-center">
+        <p class="text-[#4ade80] text-2xl font-display tracking-wider mb-2">🌿 Лесной</p>
+        <p class="text-white/40 text-sm">ул. Ибраимова, 70 · Бишкек · +996 997 000 027</p>
+        <p class="text-white/30 text-sm">Ежедневно 7:30 – 01:00</p>
+        <p class="text-white/20 text-xs mt-6">© 2026 Кафе-бар «Лесной». Все права защищены.</p>
+    </div>
+</footer>
+
+<div class="mobile-cta">
+    <a href="tel:+996997000027" class="btn-green flex-1 py-2.5 rounded-xl text-sm text-center">📞 Позвонить</a>
+    <a href="https://wa.me/996997000027" target="_blank" class="btn-outline-green flex-1 py-2.5 rounded-xl text-sm text-center">💬 WhatsApp</a>
+    <a href="#booking" class="btn-outline-green flex-1 py-2.5 rounded-xl text-sm text-center">📅 Столик</a>
+</div>
+
+<script>
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 60));
+
+    document.getElementById('menuToggle').addEventListener('click', () => {
+        document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+    document.querySelectorAll('#mobileMenu a').forEach(a => {
+        a.addEventListener('click', () => document.getElementById('mobileMenu').classList.add('hidden'));
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    function updateStatus() {
+        const now = new Date();
+        const total = now.getHours() * 60 + now.getMinutes();
+        const el = document.getElementById('statusIndicator');
+        if (total >= 450 || total < 60) {
+            el.innerHTML = '🟢 Открыто сейчас · 7:30–01:00';
+            el.className = 'text-[#16a34a] text-sm mt-1';
+        } else {
+            el.innerHTML = '🔴 Закрыто сейчас · Открываем в 7:30';
+            el.className = 'text-red-500 text-sm mt-1';
+        }
+    }
+    updateStatus();
+    setInterval(updateStatus, 60000);
+</script>
+</body>
+</html>
